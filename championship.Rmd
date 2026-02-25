@@ -1,0 +1,233 @@
+---
+title: "championship"
+output: html_document
+date: "2025-11-24"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+
+library(Stat2Data)
+library(mosaic)
+library(readr)
+library(lubridate)
+library("corrplot")
+
+```
+
+## R Markdown
+
+This is an R Markdown document. Markdown is a simple formatting syntax for authoring HTML, PDF, and MS Word documents. For more details on using R Markdown see <http://rmarkdown.rstudio.com>.
+
+When you click the **Knit** button a document will be generated that includes both content as well as the output of any embedded R code chunks within the document. You can embed an R code chunk like this:
+
+```{r cars}
+
+NCAA = read.csv("ChampionshipDataDate.csv")
+
+```
+
+## Including Plots
+
+You can also embed plots, for example:
+
+```{r, echo = FALSE}
+
+
+NCAA1 <- NCAA %>%
+  group_by(Gymnast_Name) %>%
+  summarise(
+    avg_home               = mean(Home, na.rm = TRUE),
+    avg_travel_dist        = mean(Travel_Dist, na.rm = TRUE),
+    avg_year_in_school     = mean(Year_In_School, na.rm = TRUE),
+    avg_rotation_order     = mean(Rotation_Order, na.rm = TRUE),
+    avg_final_score        = mean(Final_Routine_Score, na.rm = TRUE),
+    avg_fall_count         = mean(Fall_Count, na.rm = TRUE),
+    avg_deductions         = mean(Form_Deduction_Count, na.rm = TRUE),
+    avg_handstands_missed  = mean(Handstands_Missed, na.rm = TRUE),
+    avg_dismount_stick     = mean(Dismount_Stick, na.rm = TRUE),  # proportion
+    avg_dismount_steps     = mean(Dismount_Steps, na.rm = TRUE),
+    avg_crowd_reaction     = mean(Crowd_Reaction, na.rm = TRUE),
+    avg_attendance         = mean(Attendance_Number, na.rm = TRUE),
+    avg_wait_time          = mean(Wait_Time, na.rm = TRUE)
+  )
+
+```
+
+
+
+```{r}
+
+detach("package:MASS", unload = TRUE)
+
+NCAA_corr <- NCAA %>%
+  mutate(
+    start_hour = hour(hms(Start_Time)),
+    start_minutes = minute(hms(Start_Time))
+  ) %>%
+  select(
+    -Meet_ID, -Date, -Venue, -Team, -Gymnast_Name, -Start_Time
+  )
+
+
+NCAA_cor <- cor(NCAA_corr)
+
+corrplot(
+  NCAA_cor,
+  method = "color",
+  tl.col = "black",     
+  tl.srt = 45,      
+)
+
+```
+```{r}
+
+# regression
+
+interaction_mod <- lm(Final_Routine_Score ~ .*Home, data=NCAA_corr)
+
+summary(interaction_mod)
+
+ncaa_mod <- lm(Final_Routine_Score ~ ., data=NCAA_corr)
+
+NCAA_vis <- NCAA_corr %>%
+  mutate(
+    z_rotation = -1 * scale(Rotation_Order)[,1],
+    z_wait = -1 * scale(Wait_Time)[,1],
+    z_attendance = -1 * scale(Attendance_Number)[,1],
+    z_crowd = -1 * scale(Crowd_Reaction)[,1],
+    pressure_index = z_rotation + z_wait + z_attendance + z_crowd,
+    performance = 3*Fall_Count + 1.5*Dismount_Steps + Form_Deduction_Count + Handstands_Missed
+  )
+
+NCAA_mod1 <- lm(Final_Routine_Score ~ .*Home, data=NCAA_vis)
+
+NCAA_long <- NCAA_vis %>%
+  tidyr::pivot_longer(
+    cols = c(pressure_index, performance),
+    names_to = "metric",
+    values_to = "value"
+  )
+
+ggplot(NCAA_vis, aes(x = Wait_Time, y = Final_Routine_Score, color = factor(Home))) +
+  geom_point(alpha = 0.7) +
+  geom_smooth(method = "lm", se = TRUE) +
+  scale_color_manual(
+    values = c("0" = "orange", "1" = "purple"),
+    labels = c("0" = "Away", "1" = "Home")
+  ) +
+  theme_minimal() +
+  labs(
+    title = "Effect of Attendance on Final Routine Score in UNC Gymnastics",
+    subtitle = "By Home and Away Teams",
+    x = "Attendance Number",
+    y = "Final Routine Score",
+    color = "Home"
+  )
+
+
+
+NCAA_mod2 <- lm(Final_Routine_Score ~ performance*Home, data=NCAA_vis)
+summary(NCAA_mod2)
+
+NCAA_mod3 <- lm(Final_Routine_Score ~ pressure_index*Home, data=NCAA_vis)
+summary(NCAA_mod3)
+
+ggplot(NCAA_long, aes(x = value, y = Final_Routine_Score, color = factor(Home))) +
+  geom_point(alpha = 0.7) +
+  geom_smooth(method = "lm", se = TRUE) +
+  facet_wrap(~ metric, scales = "free_x") +
+  scale_color_manual(
+    values = c("0" = "blue", "1" = "red"),
+    labels = c("0" = "Away", "1" = "Home")
+  ) +
+  theme_minimal() +
+  labs(
+    title = "Effect of Pressure and Performance on Final Routine Score in UNC Gymnastics",
+    subtitle = "By Home and Away Teams",
+    x = "Value",
+    y = "Final Routine Score",
+    color = "Home"
+  )
+
+
+```
+
+```{r}
+library(MASS)
+
+
+full_model <- lm(Final_Routine_Score ~ .,
+                 data = NCAA_corr)
+
+full_model <- lm(Final_Routine_Score ~ ., data = NCAA_corr)
+
+# null model
+null_model <- lm(Final_Routine_Score ~ 1, data = NCAA_corr)
+
+# Stepwise both directions
+step_model <- stepAIC(
+  null_model,
+  scope = list(lower = null_model, upper = full_model),
+  direction = "both",
+  trace = TRUE
+)
+
+anova_mod <- aov(Final_Routine_Score ~ Attendance_Number * Home, data = NCAA)
+summary(anova_mod)
+
+summary(step_model)
+
+NCAA_corr$Home <- factor(NCAA_corr$Home, labels = c("Away", "Home"))
+
+ggplot(NCAA_corr, aes(x = Home, y = Wait_Time, fill = Home)) +
+  geom_boxplot(alpha = 0.6, outlier.color = "black", outlier.shape = 16) +
+  scale_fill_manual(values = c("Away" = "#ff7f7f", "Home" = "#7f9fff")) +
+  labs(
+    title = "Distribution of Wait Time by Home and Away Teams",
+    x = "Location",
+    y = "Wait Time (Seconds)",
+    fill = "Location"
+  ) +
+  theme_minimal(base_size = 14) +
+  theme(
+    plot.title = element_text(face = "bold"),
+    legend.position = "none"
+  )
+
+home_data  <- subset(NCAA, Home == 1)
+away_data  <- subset(NCAA, Home == 0)
+
+cor_home <- cor(home_data$Attendance_Number,
+                home_data$Final_Routine_Score)
+
+cor_away <- cor(away_data$Attendance_Number,
+                away_data$Final_Routine_Score)
+
+cor_home
+cor_away
+
+wilcox.test(Wait_Time ~ Home, data = NCAA_corr)
+
+wait_ci <- NCAA_corr %>%
+  group_by(Home) %>%
+  summarize(
+    mean_wait = median(Wait_Time, na.rm = TRUE),
+    sd_wait = sd(Wait_Time, na.rm = TRUE),
+    n = sum(!is.na(Wait_Time)),
+    se = sd_wait / sqrt(n),
+    ci_lower = mean_wait - qt(0.975, df = n-1) * se,
+    ci_upper = mean_wait + qt(0.975, df = n-1) * se
+  )
+```
+
+
+```{r}
+print(wait_ci)
+```
+
+
+```{r}
+```
+
+

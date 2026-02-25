@@ -1,0 +1,313 @@
+"Meet_ID","Date","Venue","Home","Start_Time","Travel_Dist","Team","Gymnast_Name","Year_In_School","Rotation_Order","Final_Routine_Score","Fall_Count","Dismount_Stick","Dismount_Steps","Form_Deduction_Count","Handstands_Missed","Crowd_Reaction","Attendance_Number","Wait_Time"
+"PITT_vs_UNC_2025","02/14/25","Fitzgerald Field House",0,19:00:00,475,"UNC","Julia Knower",4,1,9.75,0,0,1,1,0,2,866,101
+"PITT_vs_UNC_2025","02/14/25","Fitzgerald Field House",0,19:00:00,475,"UNC","Neve King",2,2,9.6,0,0,1,1,0,2,866,115
+"PITT_vs_UNC_2025","02/14/25","Fitzgerald Field House",0,19:00:00,475,"UNC","Bella Miller",4,3,9.675,0,0,2,3,2,1,866,106
+"PITT_vs_UNC_2025","02/14/25","Fitzgerald Field House",0,19:00:00,475,"UNC","Gwen Fink",3,4,9.725,0,0,1,1,1,2,866,90
+"PITT_vs_UNC_2025","02/14/25","Fitzgerald Field House",0,19:00:00,475,"UNC","Isabelle Schaefer",4,5,9.775,0,0,1,1,0,2,866,89
+"PITT_vs_UNC_2025","02/14/25","Fitzgerald Field House",0,19:00:00,475,"UNC","Lali Dekanoidze",4,6,9.875,0,1,0,0,0,3,866,110
+"PITT_vs_UNC_2025","02/14/25","Fitzgerald Field House",1,19:00:00,0,"PITT","Kennedy Duke",3,1,9.75,0,1,0,0,0,3,866,137
+"PITT_vs_UNC_2025","02/14/25","Fitzgerald Field House",1,19:00:00,0,"PITT","Jah'Liyah Bedminster",4,2,9.675,0,0,1,2,0,2,866,96
+"PITT_vs_UNC_2025","02/14/25","Fitzgerald Field House",1,19:00:00,0,"PITT","Jaime Pratt",3,3,9.75,0,1,1,3,2,2,866,105
+"PITT_vs_UNC_2025","02/14/25","Fitzgerald Field House",1,19:00:00,0,"PITT","Camryn Chiu",1,4,9.1,1,0,1,4,2,2,866,98
+"PITT_vs_UNC_2025","02/14/25","Fitzgerald Field House",1,19:00:00,0,"PITT","Emily Todd",2,5,9.775,0,0,1,4,3,2,866,91
+"PITT_vs_UNC_2025","02/14/25","Fitzgerald Field House",1,19:00:00,0,"PITT","Faith Lerro",5,6,9.475,0,0,2,3,2,2,866,113
+"NCSU_vs_UNC_2025","02/21/25","Reynolds Coliseum",0,19:00:00,25,"UNC","Julia Knower",4,1,9.85,0,1,0,1,1,1,2747,153
+"NCSU_vs_UNC_2025","02/21/25","Reynolds Coliseum",0,19:00:00,25,"UNC","Neve King",2,2,9.75,0,1,0,1,1,1,2747,108
+"NCSU_vs_UNC_2025","02/21/25","Reynolds Coliseum",0,19:00:00,25,"UNC","Claire Stippich",3,3,9.85,0,0,1,0,0,0,2747,90
+"NCSU_vs_UNC_2025","02/21/25","Reynolds Coliseum",0,19:00:00,25,"UNC","Gwen Fink",3,4,9.8,0,0,1,0,0,0,2747,92
+"NCSU_vs_UNC_2025","02/21/25","Reynolds Coliseum",0,19:00:00,25,"UNC","Isabelle Schaefer",4,5,9.825,0,0,1,2,2,0,2747,92
+"NCSU_vs_UNC_2025","02/21/25","Reynolds Coliseum",0,19:00:00,25,"UNC","Lali Dekanoidze",4,6,9.925,0,1,0,0,0,0,2747,82
+"NCSU_vs_UNC_2025","02/21/25","Reynolds Coliseum",1,19:00:00,0,"NCSU","Kailee Adomaites",3,1,9.75,0,0,1,1,0,1,2747,116
+"NCSU_vs_UNC_2025","02/21/25","Reynolds Coliseum",1,19:00:00,0,"NCSU","Peyton Childs",4,2,9.8,0,1,0,0,0,2,2747,80
+"NCSU_vs_UNC_2025","02/21/25","Reynolds Coliseum",1,19:00:00,0,"NCSU","Ava Meyers",1,3,9.825,0,0,1,1,0,2,2747,84
+"NCSU_vs_UNC_2025","02/21/25","Reynolds Coliseum",1,19:00:00,0,"NCSU","Caroline Volk",1,4,9.85,0,0,1,3,2,2,2747,78
+"NCSU_vs_UNC_2025","02/21/25","Reynolds Coliseum",1,19:00:00,0,"NCSU","Elle Hadrick",2,5,9.875,0,1,0,1,0,3,2747,84
+"NCSU_vs_UNC_2025","02/21/25","Reynolds Coliseum",1,19:00:00,0,"NCSU","Katie Harper",2,6,9.9,0,0,2,2,0,2,2747,77
+"UNC_vs_WM_2025","03/14/25","Carmichael Arena",0,19:00:00,736,"WM","Reilan Garvey",1,1,9.775,0,0,1,1,0,2,2003,173
+"UNC_vs_WM_2025","03/14/25","Carmichael Arena",0,19:00:00,736,"WM","Molly Freeman",4,2,9.75,0,0,2,3,1,1,2003,142
+"UNC_vs_WM_2025","03/14/25","Carmichael Arena",0,19:00:00,736,"WM","Sarah Moranvansky",5,3,9.8,0,0,1,1,0,2,2003,92
+"UNC_vs_WM_2025","03/14/25","Carmichael Arena",0,19:00:00,736,"WM","Reese Samuelson",2,4,9.775,0,0,1,3,2,1,2003,87
+"UNC_vs_WM_2025","03/14/25","Carmichael Arena",0,19:00:00,736,"WM","Makenna King",3,5,9.7,0,0,2,3,2,1,2003,84
+"UNC_vs_WM_2025","03/14/25","Carmichael Arena",0,19:00:00,736,"WM","Julie Korfhage",2,6,9.775,0,1,0,3,3,2,2003,64
+"UNC_vs_WM_2025","03/14/25","Carmichael Arena",1,19:00:00,0,"UNC","Julia Knower",4,1,9.825,0,0,1,1,0,2,2003,120
+"UNC_vs_WM_2025","03/14/25","Carmichael Arena",1,19:00:00,0,"UNC","Neve King",2,2,9.8,0,0,1,1,0,2,2003,69
+"UNC_vs_WM_2025","03/14/25","Carmichael Arena",1,19:00:00,0,"UNC","Claire Stippich",3,3,9.85,0,1,0,2,0,3,2003,83
+"UNC_vs_WM_2025","03/14/25","Carmichael Arena",1,19:00:00,0,"UNC","Gwen Fink",3,4,9.775,0,0,1,2,3,2,2003,88
+"UNC_vs_WM_2025","03/14/25","Carmichael Arena",1,19:00:00,0,"UNC","Isabelle Schaefer",4,5,9.875,0,1,0,0,1,3,2003,70
+"UNC_vs_WM_2025","03/14/25","Carmichael Arena",1,19:00:00,0,"UNC","Lali Dekanoidze",4,6,9.925,0,1,0,0,0,3,2003,73
+"UNC_vs_NCSU_2024","01/19/24","Carmichael Arena",0,21:11:00,25,"NCSU","Kailee Adomaites",2,1,9.65,0,0,2,4,0,1,2557,173
+"UNC_vs_NCSU_2024","01/19/24","Carmichael Arena",0,21:11:00,25,"NCSU","Peyton Childs",3,2,9.8,0,0,1,2,1,1,2557,132
+"UNC_vs_NCSU_2024","01/19/24","Carmichael Arena",0,21:11:00,25,"NCSU","Elle Hadrick",1,3,9.75,0,0,2,3,2,1,2557,116
+"UNC_vs_NCSU_2024","01/19/24","Carmichael Arena",0,21:11:00,25,"NCSU","Katie Harper",1,4,9.85,0,1,0,2,0,1,2557,107
+"UNC_vs_NCSU_2024","01/19/24","Carmichael Arena",0,21:11:00,25,"NCSU","Alexis Ortega",5,5,9.75,0,0,1,2,0,1,2557,94
+"UNC_vs_NCSU_2024","01/19/24","Carmichael Arena",0,21:11:00,25,"NCSU","Emily Shepard",5,6,9.9,0,1,0,1,0,1,2557,102
+"UNC_vs_NCSU_2024","01/19/24","Carmichael Arena",1,21:11:00,0,"UNC","Jamie Shearer",4,1,9.6,0,1,0,4,3,2,2557,108
+"UNC_vs_NCSU_2024","01/19/24","Carmichael Arena",1,21:11:00,0,"UNC","Julia Knower",3,2,9.6,0,1,0,3,3,2,2557,105
+"UNC_vs_NCSU_2024","01/19/24","Carmichael Arena",1,21:11:00,0,"UNC","Jessica Naranjo",1,3,9.6,0,1,0,4,1,2,2557,125
+"UNC_vs_NCSU_2024","01/19/24","Carmichael Arena",1,21:11:00,0,"UNC","Gwen Fink",2,4,9.8,0,0,1,2,1,2,2557,112
+"UNC_vs_NCSU_2024","01/19/24","Carmichael Arena",1,21:11:00,0,"UNC","Isabelle Schaefer",3,5,9.7,0,0,2,1,2,2,2557,69
+"UNC_vs_NCSU_2024","01/19/24","Carmichael Arena",1,21:11:00,0,"UNC","Lali Dekanoidze",3,6,9.3,1,0,4,0,0,2,2557,72
+"UNC_vs_Clemson_2024","01/26/24","Carmichael Arena",0,21:28:00,273,"Clemson","Rebecca Wells",4,1,9.9,0,1,0,1,0,1,2458,100
+"UNC_vs_Clemson_2024","01/26/24","Carmichael Arena",0,21:28:00,273,"Clemson","Eve Jackson",3,2,9.8,0,0,2,1,0,1,2458,104
+"UNC_vs_Clemson_2024","01/26/24","Carmichael Arena",0,21:28:00,273,"Clemson","Lilly Lippeatt",1,3,9.85,0,0,1,1,0,1,2458,123
+"UNC_vs_Clemson_2024","01/26/24","Carmichael Arena",0,21:28:00,273,"Clemson","Kaitlin DeGuzman",5,4,9.8,0,1,0,2,2,1,2458,60
+"UNC_vs_Clemson_2024","01/26/24","Carmichael Arena",0,21:28:00,273,"Clemson","Lauren Rutherford",3,5,9.85,0,0,1,2,2,1,2458,95
+"UNC_vs_Clemson_2024","01/26/24","Carmichael Arena",0,21:28:00,273,"Clemson","Trinity Brown",2,6,9.75,0,0,2,1,1,1,2458,98
+"UNC_vs_Clemson_2024","01/26/24","Carmichael Arena",1,21:28:00,0,"UNC","Jamie Shearer",4,1,9.2,1,0,2,4,2,1,2458,74
+"UNC_vs_Clemson_2024","01/26/24","Carmichael Arena",1,21:28:00,0,"UNC","Jessica Naranjo",1,2,9.15,1,0,1,2,1,1,2458,116
+"UNC_vs_Clemson_2024","01/26/24","Carmichael Arena",1,21:28:00,0,"UNC","Julia Knower",3,3,9.7,0,1,0,2,1,1,2458,195
+"UNC_vs_Clemson_2024","01/26/24","Carmichael Arena",1,21:28:00,0,"UNC","Gwen Fink",2,4,9.2,1,0,2,2,1,1,2458,100
+"UNC_vs_Clemson_2024","01/26/24","Carmichael Arena",1,21:28:00,0,"UNC","Isabelle Schaefer",3,5,9.95,0,1,0,0,1,3,2458,122
+"UNC_vs_Clemson_2024","01/26/24","Carmichael Arena",1,21:28:00,0,"UNC","Kaya Forbes",2,6,9.65,0,0,2,1,2,2,2458,91
+"PITT_vs_UNC_2024","02/02/24","Fitzgerald Field House",0,20:54:00,475,"UNC","Julia Knower",3,1,9.7,0,0,2,2,0,0,904,64
+"PITT_vs_UNC_2024","02/02/24","Fitzgerald Field House",0,20:54:00,475,"UNC","Jamie Shearer",4,2,9.6,0,0,2,3,3,0,904,95
+"PITT_vs_UNC_2024","02/02/24","Fitzgerald Field House",0,20:54:00,475,"UNC","Gwen Fink",2,3,9.75,0,0,1,2,0,1,904,96
+"PITT_vs_UNC_2024","02/02/24","Fitzgerald Field House",0,20:54:00,475,"UNC","Isabelle Schaefer",3,4,9.1,1,0,2,2,1,1,904,85
+"PITT_vs_UNC_2024","02/02/24","Fitzgerald Field House",0,20:54:00,475,"UNC","Lali Dekanoidze",3,5,9.8,0,0,2,1,1,1,904,131
+"PITT_vs_UNC_2024","02/02/24","Fitzgerald Field House",0,20:54:00,475,"UNC","Kaya Forbes",2,6,9.7,0,1,0,3,1,1,904,65
+"PITT_vs_UNC_2024","02/02/24","Fitzgerald Field House",1,20:54:00,0,"PITT","Julie Madso",1,1,9.725,0,0,1,3,1,1,904,88
+"PITT_vs_UNC_2024","02/02/24","Fitzgerald Field House",1,20:54:00,0,"PITT","Faith Lerro",4,2,9.725,0,0,1,1,1,2,904,85
+"PITT_vs_UNC_2024","02/02/24","Fitzgerald Field House",1,20:54:00,0,"PITT","Arayah Simons",4,3,9.825,0,1,0,1,1,2,904,100
+"PITT_vs_UNC_2024","02/02/24","Fitzgerald Field House",1,20:54:00,0,"PITT","Jordyn Ewing",3,4,9.8,0,1,0,2,2,2,904,107
+"PITT_vs_UNC_2024","02/02/24","Fitzgerald Field House",1,20:54:00,0,"PITT","Emily Todd",1,5,9.85,0,1,0,2,2,2,904,74
+"PITT_vs_UNC_2024","02/02/24","Fitzgerald Field House",1,20:54:00,0,"PITT","Jah'Liyah Bedminster",4,6,9.75,0,1,0,2,0,2,904,90
+"UNC_vs_Temple_2022","02/12/22","Carmichael Arena",0,17:15:00,412,"Temple","Hannah Stallings",1,1,9.75,0,0,1,3,1,1,1576,75
+"UNC_vs_Temple_2022","02/12/22","Carmichael Arena",0,17:15:00,412,"Temple","Caitlin Grey",4,2,9.725,0,1,0,4,3,1,1576,91
+"UNC_vs_Temple_2022","02/12/22","Carmichael Arena",0,17:15:00,412,"Temple","Sarah Stallings",1,3,9.775,0,0,2,1,2,1,1576,81
+"UNC_vs_Temple_2022","02/12/22","Carmichael Arena",0,17:15:00,412,"Temple","Madison Brooks",1,4,9.725,0,1,0,4,2,1,1576,78
+"UNC_vs_Temple_2022","02/12/22","Carmichael Arena",0,17:15:00,412,"Temple","Brooke Donabedian",2,5,9.775,0,0,1,3,1,1,1576,98
+"UNC_vs_Temple_2022","02/12/22","Carmichael Arena",0,17:15:00,412,"Temple","Ariana Castrence",4,6,9.575,0,0,2,3,1,0,1576,69
+"UNC_vs_Temple_2022","02/12/22","Carmichael Arena",1,17:15:00,0,"UNC","Jamie Shearer",2,1,8.125,2,0,1,5,2,1,1576,110
+"UNC_vs_Temple_2022","02/12/22","Carmichael Arena",1,17:15:00,0,"UNC","Brianna Greenlow",3,2,9.775,0,0,1,2,2,2,1576,217
+"UNC_vs_Temple_2022","02/12/22","Carmichael Arena",1,17:15:00,0,"UNC","Julia Knower",1,3,9.825,0,1,0,3,1,2,1576,73
+"UNC_vs_Temple_2022","02/12/22","Carmichael Arena",1,17:15:00,0,"UNC","Lali Dekadnoidze",1,4,9.95,0,1,0,0,1,3,1576,80
+"UNC_vs_Temple_2022","02/12/22","Carmichael Arena",1,17:15:00,0,"UNC","Isabelle Schaefer",1,5,9.875,0,0,1,1,1,3,1576,79
+"UNC_vs_Temple_2022","02/12/22","Carmichael Arena",1,17:15:00,0,"UNC","Elizabeth Culton",3,6,9.125,1,0,1,0,2,2,1576,76
+"NCSU_vs_UNC_2022","02/19/22","Reynolds Coliseum",0,16:00:00,25,"UNC","Jamie Shearer",2,1,9.7,0,1,0,2,2,1,1623,72
+"NCSU_vs_UNC_2022","02/19/22","Reynolds Coliseum",0,16:00:00,25,"UNC","Brianna Greenlow",3,2,9.8,0,0,1,2,1,0,1623,181
+"NCSU_vs_UNC_2022","02/19/22","Reynolds Coliseum",0,16:00:00,25,"UNC","Julia Knower",1,3,9.8,0,1,0,2,2,1,1623,85
+"NCSU_vs_UNC_2022","02/19/22","Reynolds Coliseum",0,16:00:00,25,"UNC","Lali Dekadnoidze",1,4,9.8,0,0,1,1,2,1,1623,103
+"NCSU_vs_UNC_2022","02/19/22","Reynolds Coliseum",0,16:00:00,25,"UNC","Isabelle Schaefer",1,5,9.8,0,1,0,1,2,1,1623,77
+"NCSU_vs_UNC_2022","02/19/22","Reynolds Coliseum",0,16:00:00,25,"UNC","Elizabeth Culton",3,6,9.825,0,0,1,0,1,0,1623,81
+"NCSU_vs_UNC_2022","02/19/22","Reynolds Coliseum",1,16:00:00,0,"NCSU","Meredith Robinson",4,1,9.725,0,0,1,1,1,2,1623,106
+"NCSU_vs_UNC_2022","02/19/22","Reynolds Coliseum",1,16:00:00,0,"NCSU","Madison Benson",2,2,9.675,0,0,1,3,2,2,1623,78
+"NCSU_vs_UNC_2022","02/19/22","Reynolds Coliseum",1,16:00:00,0,"NCSU","Alexis Ortega",3,3,9.075,1,0,1,3,3,2,1623,82
+"NCSU_vs_UNC_2022","02/19/22","Reynolds Coliseum",1,16:00:00,0,"NCSU","Carina Jordan",2,4,9.8,0,0,1,2,1,2,1623,112
+"NCSU_vs_UNC_2022","02/19/22","Reynolds Coliseum",1,16:00:00,0,"NCSU","Lauren Rutherford",1,5,9.875,0,0,1,1,1,2,1623,79
+"NCSU_vs_UNC_2022","02/19/22","Reynolds Coliseum",1,16:00:00,0,"NCSU","Emily Shepard",3,6,9.825,0,0,1,3,0,2,1623,65
+"UNC_vs_WV_2022","02/24/22","Carmichael Arena",0,18:45:00,400,"WV","Rachel Hornung",4,1,9.625,0,1,0,4,2,1,1232,111
+"UNC_vs_WV_2022","02/24/22","Carmichael Arena",0,18:45:00,400,"WV","Anna Leigh",1,2,9.825,0,0,1,1,2,1,1232,108
+"UNC_vs_WV_2022","02/24/22","Carmichael Arena",0,18:45:00,400,"WV","Kianna Yancey",3,3,9.825,0,0,1,1,3,0,1232,83
+"UNC_vs_WV_2022","02/24/22","Carmichael Arena",0,18:45:00,400,"WV","Kendra Combs",4,4,9.8,0,1,0,2,2,1,1232,72
+"UNC_vs_WV_2022","02/24/22","Carmichael Arena",0,18:45:00,400,"WV","Brooke Alban",1,5,9.8,0,0,1,1,2,1,1232,58
+"UNC_vs_WV_2022","02/24/22","Carmichael Arena",0,18:45:00,400,"WV","Emily Holmes-Hackerd",3,6,9.575,1,1,0,1,1,1,1232,69
+"UNC_vs_WV_2022","02/24/22","Carmichael Arena",1,18:45:00,0,"UNC","Jamie Shearer",2,1,9.775,0,1,0,2,2,3,1232,73
+"UNC_vs_WV_2022","02/24/22","Carmichael Arena",1,18:45:00,0,"UNC","Brianna Greenlow",3,2,9.775,0,1,0,2,2,2,1232,70
+"UNC_vs_WV_2022","02/24/22","Carmichael Arena",1,18:45:00,0,"UNC","Julia Knower",1,3,9.825,0,1,0,2,1,3,1232,75
+"UNC_vs_WV_2022","02/24/22","Carmichael Arena",1,18:45:00,0,"UNC","Lali Dekadnoidze",1,4,9.875,0,1,0,0,1,3,1232,69
+"UNC_vs_WV_2022","02/24/22","Carmichael Arena",1,18:45:00,0,"UNC","Isabelle Schaefer",1,5,9.725,0,0,2,1,1,2,1232,74
+"UNC_vs_WV_2022","02/24/22","Carmichael Arena",1,18:45:00,0,"UNC","Elizabeth Culton",3,6,9.875,0,1,0,1,1,3,1232,66
+"LIU_vs_UNC_2022","03/06/22","Pratt Recreation Center",0,14:00:00,499,"UNC","Jamie Shearer",2,1,9.75,0,1,0,3,1,2,694,150
+"LIU_vs_UNC_2022","03/06/22","Pratt Recreation Center",0,14:00:00,499,"UNC","Kate Greene",2,2,9.875,0,1,0,1,1,1,694,139
+"LIU_vs_UNC_2022","03/06/22","Pratt Recreation Center",0,14:00:00,499,"UNC","Brianna Greenlow",3,3,9.7,0,0,2,2,2,1,694,89
+"LIU_vs_UNC_2022","03/07/22","Pratt Recreation Center",0,14:00:00,499,"UNC","Julia Knower",1,4,9.8,0,0,1,2,0,1,694,106
+"LIU_vs_UNC_2022","03/06/22","Pratt Recreation Center",0,14:00:00,499,"UNC","Isabelle Schaefer",1,5,9.925,0,1,0,0,1,2,694,85
+"LIU_vs_UNC_2022","03/06/22","Pratt Recreation Center",0,14:00:00,499,"UNC","Elizabeth Culton",3,6,9.95,0,1,0,1,0,2,694,88
+"LIU_vs_UNC_2022","03/06/22","Pratt Recreation Center",1,14:00:00,0,"LIU","Jah'Liyah Bedminster",2,1,9.775,0,1,0,2,1,2,694,96
+"LIU_vs_UNC_2022","03/06/22","Pratt Recreation Center",1,14:00:00,0,"LIU","Ilka Juk",1,2,9.425,0,0,1,5,2,2,694,114
+"LIU_vs_UNC_2022","03/06/22","Pratt Recreation Center",1,14:00:00,0,"LIU","Kira Sanchez",1,3,8.15,2,0,1,4,1,1,694,122
+"LIU_vs_UNC_2022","03/06/22","Pratt Recreation Center",1,14:00:00,0,"LIU","Lauren Miller",2,4,8.925,1,0,1,2,2,2,694,119
+"LIU_vs_UNC_2022","03/06/22","Pratt Recreation Center",1,14:00:00,0,"LIU","Ella Castellanos",2,5,9.725,0,1,0,3,1,2,694,124
+"LIU_vs_UNC_2022","03/06/22","Pratt Recreation Center",1,14:00:00,0,"LIU","Mara Titarsolej",2,6,10,0,1,0,0,0,3,694,115
+"UGA_vs_UNC_2022","03/12/22","Stegeman Coliseum",0,16:00:00,329,"UNC","Jamie Shearer",2,1,9.8,0,0,1,2,1,1,8216,131
+"UGA_vs_UNC_2022","03/12/22","Stegeman Coliseum",0,16:00:00,329,"UNC","Kate Greene",2,2,9.8,0,0,1,2,1,1,8216,101
+"UGA_vs_UNC_2022","03/12/22","Stegeman Coliseum",0,16:00:00,329,"UNC","Brianna Greenlow",3,3,9.75,0,1,0,3,1,1,8216,99
+"UGA_vs_UNC_2022","03/12/22","Stegeman Coliseum",0,16:00:00,329,"UNC","Julia Knower",1,4,9.825,0,1,0,2,1,1,8216,80
+"UGA_vs_UNC_2022","03/12/22","Stegeman Coliseum",0,16:00:00,329,"UNC","Isabelle Schaefer",1,5,9.85,0,1,0,2,1,2,8216,146
+"UGA_vs_UNC_2022","03/12/22","Stegeman Coliseum",0,16:00:00,329,"UNC","Elizabeth Culton",3,6,9.875,0,1,0,3,0,2,8216,85
+"UGA_vs_UNC_2022","03/12/22","Stegeman Coliseum",1,16:00:00,0,"UGA","Abbey Ward",4,1,9.85,0,1,0,2,1,3,8216,135
+"UGA_vs_UNC_2022","03/12/22","Stegeman Coliseum",1,16:00:00,0,"UGA","Haley De Jong",3,2,9.85,0,0,1,2,1,2,8216,114
+"UGA_vs_UNC_2022","03/12/22","Stegeman Coliseum",1,16:00:00,0,"UGA","Katie Finnegan",2,3,9.75,0,0,1,3,1,3,8216,76
+"UGA_vs_UNC_2022","03/12/22","Stegeman Coliseum",1,16:00:00,0,"UGA","Emily Schild",4,4,9.125,1,0,1,1,2,1,8216,83
+"UGA_vs_UNC_2022","03/12/22","Stegeman Coliseum",1,16:00:00,0,"UGA","Megan Roberts",4,5,9.85,0,1,0,2,1,2,8216,105
+"UGA_vs_UNC_2022","03/12/22","Stegeman Coliseum",1,16:00:00,0,"UGA","Victoria Nguyen",2,6,9.9,0,0,1,1,1,3,8216,74
+"UNC_vs_NCSU_2023","1/9/23","Carmichael Arena",0,18:00:00,25,"NCSU","Hailey Merchant",2,1,9.775,0,0,1,2,1,1,1503,111
+"UNC_vs_NCSU_2023","1/9/23","Carmichael Arena",0,18:00:00,25,"NCSU","Peyton Childs",2,2,9.8,0,1,0,2,1,1,1503,124
+"UNC_vs_NCSU_2023","1/9/23","Carmichael Arena",0,18:00:00,25,"NCSU","Kailee Adomaites",1,3,9.825,0,0,1,1,1,1,1503,141
+"UNC_vs_NCSU_2023","1/9/23","Carmichael Arena",0,18:00:00,25,"NCSU","Alexis Ortega",4,4,9.725,0,0,1,3,1,1,1503,96
+"UNC_vs_NCSU_2023","1/9/23","Carmichael Arena",0,18:00:00,25,"NCSU","Emily Shepard",4,5,9.875,0,1,0,1,0,1,1503,121
+"UNC_vs_NCSU_2023","1/9/23","Carmichael Arena",0,18:00:00,25,"NCSU","Lauren Rutherford",2,6,9.825,0,0,1,1,1,1,1503,107
+"UNC_vs_NCSU_2023","1/9/23","Carmichael Arena",1,18:00:00,0,"UNC","Jamie Shearer",3,1,9.75,0,0,2,2,1,1,1503,99
+"UNC_vs_NCSU_2023","1/9/23","Carmichael Arena",1,18:00:00,0,"UNC","Julia Knowler",2,2,9.85,0,1,0,1,1,2,1503,104
+"UNC_vs_NCSU_2023","1/9/23","Carmichael Arena",1,18:00:00,0,"UNC","Gwen Fink",1,3,9.75,0,0,2,1,2,1,1503,93
+"UNC_vs_NCSU_2023","1/9/23","Carmichael Arena",1,18:00:00,0,"UNC","Lali Dekanoidze",2,4,9.975,0,1,0,0,0,3,1503,83
+"UNC_vs_NCSU_2023","1/9/23","Carmichael Arena",1,18:00:00,0,"UNC","Elizabeth Culton",4,5,9.8,0,0,1,2,1,1,1503,129
+"UNC_vs_NCSU_2023","1/9/23","Carmichael Arena",1,18:00:00,0,"UNC","Isabelle Schaefer",2,6,9.825,0,0,1,1,1,1,1503,91
+"UNC_vs_GW_2023","1/28/23","Carmichael",0,16:00:00,271,"GW","Anneliese Silverman",3,1,9.6,0,0,1,3,3,1,2750,130
+"UNC_vs_GW_2023","1/28/23","Carmichael",0,16:00:00,271,"GW","Rachel Katz",2,2,9.75,0,0,1,2,2,1,2750,101
+"UNC_vs_GW_2023","1/28/23","Carmichael",0,16:00:00,271,"GW","Hannah Munnelly",4,3,9.65,0,0,1,4,2,1,2750,59
+"UNC_vs_GW_2023","1/28/23","Carmichael",0,16:00:00,271,"GW","Deja Chambliss",4,4,9.7,0,0,1,4,1,1,2750,84
+"UNC_vs_GW_2023","1/28/23","Carmichael",0,16:00:00,271,"GW","Libby Garfoot",4,5,9.85,0,0,1,2,0,1,2750,55
+"UNC_vs_GW_2023","1/28/23","Carmichael",0,16:00:00,271,"GW","Madi McMullen",2,6,9.725,0,0,1,3,1,1,2750,73
+"UNC_vs_GW_2023","1/28/23","Carmichael",1,16:00:00,0,"UNC","Jamie Shearer",3,1,9.725,0,0,1,2,2,1,2750,94
+"UNC_vs_GW_2023","1/28/23","Carmichael",1,16:00:00,0,"UNC","Julia Knowler",2,2,9.725,0,1,0,3,2,2,2750,62
+"UNC_vs_GW_2023","1/28/23","Carmichael",1,16:00:00,0,"UNC","Gwen Fink",1,3,9.85,0,1,0,1,2,2,2750,74
+"UNC_vs_GW_2023","1/28/23","Carmichael",1,16:00:00,0,"UNC","Elizabeth Culton",4,4,9.65,0,0,1,5,2,1,2750,68
+"UNC_vs_GW_2023","1/28/23","Carmichael",1,16:00:00,0,"UNC","Lali Dekanoidze",2,5,9.875,0,1,0,2,0,1,2750,75
+"UNC_vs_GW_2023","1/28/23","Carmichael",1,16:00:00,0,"UNC","Isabelle Schaefer",2,6,9.9,0,1,0,1,1,2,2750,76
+"PITT_vs_UNC_2023","2/19/23","Fitzgerald Field House",0,14:00:00,475,"UNC","Jamie Shearer",3,1,9.05,1,0,1,5,2,1,1085,81
+"PITT_vs_UNC_2023","2/19/23","Fitzgerald Field House",0,14:00:00,475,"UNC","Julia Knowler",2,2,9.75,0,1,0,4,1,1,1085,90
+"PITT_vs_UNC_2023","2/19/23","Fitzgerald Field House",0,14:00:00,475,"UNC","Gwen Fink",1,3,9.775,0,0,1,2,2,1,1085,85
+"PITT_vs_UNC_2023","2/19/23","Fitzgerald Field House",0,14:00:00,475,"UNC","Elizabeth Culton",4,4,9.825,0,0,1,2,1,1,1085,76
+"PITT_vs_UNC_2023","2/19/23","Fitzgerald Field House",0,14:00:00,475,"UNC","Lali Dekanoidze",2,5,9.925,0,1,0,1,0,1,1085,72
+"PITT_vs_UNC_2023","2/19/23","Fitzgerald Field House",0,14:00:00,475,"UNC","Isabelle Schaefer",2,6,9.75,0,0,1,2,2,1,1085,79
+"PITT_vs_UNC_2023","2/19/23","Fitzgerald Field House",1,14:00:00,0,"PITT","Sidney Washington",1,1,9.825,0,1,0,2,1,1,1085,116
+"PITT_vs_UNC_2023","2/19/23","Fitzgerald Field House",1,14:00:00,0,"PITT","Reyna Garvey",1,2,9.4,0,0,2,4,2,1,1085,80
+"PITT_vs_UNC_2023","2/19/23","Fitzgerald Field House",1,14:00:00,0,"PITT","Jordan Ewing",2,3,9.7,0,0,1,3,1,1,1085,120
+"PITT_vs_UNC_2023","2/19/23","Fitzgerald Field House",1,14:00:00,0,"PITT","Natalia Pawlak",1,4,9.8,0,1,0,3,1,2,1085,69
+"PITT_vs_UNC_2023","2/19/23","Fitzgerald Field House",1,14:00:00,0,"PITT","Hallie Copperwheat",2,5,9.9,0,1,0,2,0,2,1085,78
+"PITT_vs_UNC_2023","2/19/23","Fitzgerald Field House",1,14:00:00,0,"PITT","Erin Hutchison",4,6,9.6,1,0,1,2,1,1,1085,87
+"UNC_vs_Temple_2023","2/24/23","Carmichael",0,19:30:00,412,"Temple","Madison Brooks",4,1,9.725,0,0,1,2,2,1,1908,114
+"UNC_vs_Temple_2023","2/24/23","Carmichael",0,19:30:00,412,"Temple","Madison Dorunda",2,2,9.775,0,1,0,2,2,1,1908,106
+"UNC_vs_Temple_2023","2/24/23","Carmichael",0,19:30:00,412,"Temple","Hannah Stallings",2,3,9.75,0,1,0,3,1,1,1908,95
+"UNC_vs_Temple_2023","2/24/23","Carmichael",0,19:30:00,412,"Temple","Cyrena Whalen",3,4,9.825,0,0,1,2,1,1,1908,89
+"UNC_vs_Temple_2023","2/24/23","Carmichael",0,19:30:00,412,"Temple","Sarah Stallings",2,5,9.7,0,0,1,3,2,1,1908,98
+"UNC_vs_Temple_2023","2/24/23","Carmichael",0,19:30:00,412,"Temple","Ashley Glynn",1,6,9.375,1,0,1,4,3,1,1908,100
+"UNC_vs_Temple_2023","2/24/23","Carmichael",1,19:30:00,0,"UNC","Jamie Shearer",3,1,9.725,0,1,0,3,2,2,1908,97
+"UNC_vs_Temple_2023","2/24/23","Carmichael",1,19:30:00,0,"UNC","Julia Knowler",2,2,9.75,0,0,1,3,1,1,1908,119
+"UNC_vs_Temple_2023","2/24/23","Carmichael",1,19:30:00,0,"UNC","Gwen Fink",1,3,9.85,0,1,0,2,1,2,1908,111
+"UNC_vs_Temple_2023","2/24/23","Carmichael",1,19:30:00,0,"UNC","Elizabeth Culton",4,4,9.875,0,1,0,2,0,2,1908,97
+"UNC_vs_Temple_2023","2/24/23","Carmichael",1,19:30:00,0,"UNC","Lali Dekanoidze",2,5,9.9,0,1,0,1,1,3,1908,90
+"UNC_vs_Temple_2023","2/24/23","Carmichael",1,19:30:00,0,"UNC","Isabelle Schaefer",2,6,9.675,0,0,1,3,3,1,1908,88
+"UNC_vs_AF_2023","3/3/23","Carmichael",0,19:30:00,1625,"AF","Leilani Zander",2,1,9.525,0,0,1,3,2,1,1542,109
+"UNC_vs_AF_2023","3/3/23","Carmichael",0,19:30:00,1625,"AF","Ayla McKean",2,2,9.075,1,0,1,5,2,1,1542,114
+"UNC_vs_AF_2023","3/3/23","Carmichael",0,19:30:00,1625,"AF","Madison Carlisle",1,3,9.7,0,0,1,2,2,1,1542,98
+"UNC_vs_AF_2023","3/3/23","Carmichael",0,19:30:00,1625,"AF","Velandra Brochi",2,4,9.6,0,0,1,4,2,1,1542,133
+"UNC_vs_AF_2023","3/3/23","Carmichael",0,19:30:00,1625,"AF","Amber Boll",4,5,9.65,0,0,1,4,1,1,1542,86
+"UNC_vs_AF_2023","3/3/23","Carmichael",0,19:30:00,1625,"AF","Grace Nelson",3,6,9.725,0,0,1,2,1,1,1542,87
+"UNC_vs_AF_2023","3/3/23","Carmichael",1,19:30:00,0,"UNC","Jamie Shearer",3,1,9.85,0,1,0,1,2,2,1542,103
+"UNC_vs_AF_2023","3/3/23","Carmichael",1,19:30:00,0,"UNC","Julia Knowler",2,2,9.65,0,0,2,3,1,1,1542,85
+"UNC_vs_AF_2023","3/3/23","Carmichael",1,19:30:00,0,"UNC","Gwen Fink",1,3,9.825,0,0,1,1,2,1,1542,88
+"UNC_vs_AF_2023","3/3/23","Carmichael",1,19:30:00,0,"UNC","Elizabeth Culton",4,4,9.9,0,1,0,2,0,2,1542,83
+"UNC_vs_AF_2023","3/3/23","Carmichael",1,19:30:00,0,"UNC","Lali Dekanoidze",2,5,9.925,0,0,1,1,0,1,1542,82
+"UNC_vs_AF_2023","3/3/23","Carmichael",1,19:30:00,0,"UNC","Isabelle Schaefer",2,6,9.725,0,0,1,3,1,1,1542,84
+"Alabama_vs_UNC_2025","01/11/25","Coleman Coliseum",0,20:00:00,580,"UNC","Julia Knower",4,1,9.45,0,1,0,3,2,1,8762,69
+"Alabama_vs_UNC_2025","01/11/25","Coleman Coliseum",0,20:00:00,580,"UNC","Claire Stippich",3,2,9.2,1,0,1,1,0,1,8762,88
+"Alabama_vs_UNC_2025","01/11/25","Coleman Coliseum",0,20:00:00,580,"UNC","Kaya Forbes",3,3,9.75,0,0,1,2,1,1,8762,89
+"Alabama_vs_UNC_2025","01/11/25","Coleman Coliseum",0,20:00:00,580,"UNC","Gwen Fink",3,4,9.85,0,1,0,1,2,1,8762,192
+"Alabama_vs_UNC_2025","01/11/25","Coleman Coliseum",0,20:00:00,580,"UNC","Isabelle Schaefer",4,5,9.85,0,0,1,1,1,1,8762,124
+"Alabama_vs_UNC_2025","01/11/25","Coleman Coliseum",0,20:00:00,580,"UNC","Lali Dekanoidze",4,6,9.85,0,1,0,1,1,1,8762,72
+"Alabama_vs_UNC_2025","01/11/25","Coleman Coliseum",1,20:00:00,0,"Alabama","Chloe LaCoursiere",2,1,9.825,0,1,0,2,1,3,8762,62
+"Alabama_vs_UNC_2025","01/11/25","Coleman Coliseum",1,20:00:00,0,"Alabama","Jordyn Paradise",4,2,9.8,0,0,1,2,0,2,8762,69
+"Alabama_vs_UNC_2025","01/11/25","Coleman Coliseum",1,20:00:00,0,"Alabama","Lilly Hudson",4,3,9.875,0,0,1,1,1,3,8762,68
+"Alabama_vs_UNC_2025","01/11/25","Coleman Coliseum",1,20:00:00,0,"Alabama","Ryan Fuller",1,4,9.85,0,1,0,2,0,2,8762,231
+"Alabama_vs_UNC_2025","01/11/25","Coleman Coliseum",1,20:00:00,0,"Alabama","Gabby Gladieux",3,5,9.85,0,0,1,2,0,3,8762,81
+"Alabama_vs_UNC_2025","01/11/25","Coleman Coliseum",1,20:00:00,0,"Alabama","Paityn Walker",1,6,9.9,0,1,0,1,0,3,8762,80
+"UNC_vs_GW_2025","01/18/25","Carmichael Arena",0,18:45:00,271,"GW","Zoe Safran",1,1,8.775,1,0,1,4,1,0,1311,160
+"UNC_vs_GW_2025","01/18/25","Carmichael Arena",0,18:45:00,271,"GW","Sophie Tyeryar",2,2,8,2,0,1,3,2,1,1311,128
+"UNC_vs_GW_2025","01/18/25","Carmichael Arena",0,18:45:00,271,"GW","Kasey Burke",3,3,9.675,0,0,1,3,2,1,1311,126
+"UNC_vs_GW_2025","01/18/25","Carmichael Arena",0,18:45:00,271,"GW","Rachel Katz",4,4,9.775,0,1,0,2,2,2,1311,97
+"UNC_vs_GW_2025","01/18/25","Carmichael Arena",0,18:45:00,271,"GW","Delaney DeHaan",2,5,9.5,0,0,1,3,2,1,1311,89
+"UNC_vs_GW_2025","01/18/25","Carmichael Arena",0,18:45:00,271,"GW","Lola Montevago",1,6,9.825,0,1,0,2,1,1,1311,92
+"UNC_vs_GW_2025","01/18/25","Carmichael Arena",1,18:45:00,0,"UNC","Julia Knower",4,1,9.725,0,0,1,3,1,2,1311,151
+"UNC_vs_GW_2025","01/18/25","Carmichael Arena",1,18:45:00,0,"UNC","Neve King",2,2,9.7,0,0,1,4,1,2,1311,98
+"UNC_vs_GW_2025","01/18/25","Carmichael Arena",1,18:45:00,0,"UNC","Kaya Forbes",3,3,9.725,0,0,1,1,2,2,1311,146
+"UNC_vs_GW_2025","01/18/25","Carmichael Arena",1,18:45:00,0,"UNC","Gwen Fink",3,4,9.775,0,1,0,3,1,2,1311,79
+"UNC_vs_GW_2025","01/18/25","Carmichael Arena",1,18:45:00,0,"UNC","Isabelle Schaefer",4,5,9.875,0,1,0,2,0,2,1311,87
+"UNC_vs_GW_2025","01/18/25","Carmichael Arena",1,18:45:00,0,"UNC","Lali Dekanoidze",4,6,9.9,0,0,1,1,0,2,1311,85
+"UNC_vs_NCSU_2025","01/25/25","Carmichael Arena",0,18:45:00,25,"NCSU","Kailee Adomaites",3,1,9.875,0,1,0,2,1,1,2562,162
+"UNC_vs_NCSU_2025","01/25/25","Carmichael Arena",0,18:45:00,25,"NCSU","Peyton Childs",4,2,9.8,0,0,1,2,1,1,2562,175
+"UNC_vs_NCSU_2025","01/25/25","Carmichael Arena",0,18:45:00,25,"NCSU","Ava Myers",1,3,9.8,0,0,1,2,1,1,2562,137
+"UNC_vs_NCSU_2025","01/25/25","Carmichael Arena",0,18:45:00,25,"NCSU","Caroline Volk",1,4,9.75,0,1,0,3,1,1,2562,109
+"UNC_vs_NCSU_2025","01/25/25","Carmichael Arena",0,18:45:00,25,"NCSU","Elle Hadrick",2,5,9.775,0,0,1,2,1,1,2562,112
+"UNC_vs_NCSU_2025","01/25/25","Carmichael Arena",0,18:45:00,25,"NCSU","Katie Harper",2,6,9.75,0,0,1,2,1,1,2562,115
+"UNC_vs_NCSU_2025","01/25/25","Carmichael Arena",1,18:45:00,0,"UNC","Julia Knower",4,1,9.675,0,0,1,1,1,2,2562,122
+"UNC_vs_NCSU_2025","01/25/25","Carmichael Arena",1,18:45:00,0,"UNC","Neve King",2,2,9.8,0,1,0,2,1,2,2562,108
+"UNC_vs_NCSU_2025","01/25/25","Carmichael Arena",1,18:45:00,0,"UNC","Kaya Forbes",3,3,9.775,0,0,1,2,1,1,2562,107
+"UNC_vs_NCSU_2025","01/25/25","Carmichael Arena",1,18:45:00,0,"UNC","Gwen Fink",3,4,9.85,0,0,1,1,1,2,2562,99
+"UNC_vs_NCSU_2025","01/25/25","Carmichael Arena",1,18:45:00,0,"UNC","Isabelle Schaefer",4,5,9.9,0,1,0,1,1,2,2562,113
+"UNC_vs_NCSU_2025","01/25/25","Carmichael Arena",1,18:45:00,0,"UNC","Lali Dekanoidze",4,6,9.975,0,1,0,1,0,3,2562,100
+"UNC_vs_Stanford_2025","01/31/25","Maples Pavilion",0,20:00:00,2790,"UNC","Julia Knower",4,1,9.75,0,0,1,2,1,1,1226,84
+"UNC_vs_Stanford_2025","01/31/25","Maples Pavilion",0,20:00:00,2790,"UNC","Neve King",2,2,9.8,0,1,0,2,2,1,1226,101
+"UNC_vs_Stanford_2025","01/31/25","Maples Pavilion",0,20:00:00,2790,"UNC","Kaya Forbes",3,3,9.75,0,0,1,3,0,1,1226,78
+"UNC_vs_Stanford_2025","01/31/25","Maples Pavilion",0,20:00:00,2790,"UNC","Gwen Fink",3,4,9.775,0,0,1,2,1,1,1226,93
+"UNC_vs_Stanford_2025","01/31/25","Maples Pavilion",0,20:00:00,2790,"UNC","Isabelle Schaefer",4,5,9.8,0,0,1,1,2,1,1226,78
+"UNC_vs_Stanford_2025","01/31/25","Maples Pavilion",0,20:00:00,2790,"UNC","Bella Miller",4,6,9.725,0,0,1,2,2,1,1226,81
+"UNC_vs_Stanford_2025","01/31/25","Maples Pavilion",1,20:00:00,0,"Stanford","Anapaula Gutierrez",4,1,9.875,0,1,0,2,0,1,1226,91
+"UNC_vs_Stanford_2025","01/31/25","Maples Pavilion",1,20:00:00,0,"Stanford","Kendra Chang",1,2,9.875,0,1,0,1,1,1,1226,74
+"UNC_vs_Stanford_2025","01/31/25","Maples Pavilion",1,20:00:00,0,"Stanford","Brenna Neault",4,3,9.775,0,0,1,2,1,1,1226,97
+"UNC_vs_Stanford_2025","01/31/25","Maples Pavilion",1,20:00:00,0,"Stanford","Ava Sorrento",3,4,9.875,0,0,1,1,0,1,1226,92
+"UNC_vs_Stanford_2025","01/31/25","Maples Pavilion",1,20:00:00,0,"Stanford","Anna Roberts",3,5,9.95,0,1,0,1,0,1,1226,67
+"UNC_vs_Stanford_2025","01/31/25","Maples Pavilion",1,20:00:00,0,"Stanford","Ui Soma",1,6,9.925,0,1,0,2,0,1,1226,62
+"UNC_vs_Clemson_2025","02/09/25","Carmichael Arena",0,15:45:00,273,"Clemson","Lilly Lippeatt",2,1,9.85,0,1,0,2,1,1,1517,74
+"UNC_vs_Clemson_2025","02/09/25","Carmichael Arena",0,15:45:00,273,"Clemson","Takoda Berry",2,2,9.8,0,0,1,2,0,2,1517,88
+"UNC_vs_Clemson_2025","02/09/25","Carmichael Arena",0,15:45:00,273,"Clemson","Eve Jackson",4,3,9.825,0,0,1,1,1,0,1517,99
+"UNC_vs_Clemson_2025","02/09/25","Carmichael Arena",0,15:45:00,273,"Clemson","Lauren Rutherford",4,4,9.85,0,0,1,1,0,1,1517,78
+"UNC_vs_Clemson_2025","02/09/25","Carmichael Arena",0,15:45:00,273,"Clemson","Quinn Kuhl",2,5,9.85,0,0,1,1,0,2,1517,82
+"UNC_vs_Clemson_2025","02/09/25","Carmichael Arena",0,15:45:00,273,"Clemson","Hannah Clark",1,6,9.875,0,0,1,1,1,1,1517,79
+"UNC_vs_Clemson_2025","02/09/25","Carmichael Arena",1,15:45:00,0,"UNC","Julia Knower",4,1,9.875,0,0,1,1,1,2,1517,60
+"UNC_vs_Clemson_2025","02/09/25","Carmichael Arena",1,15:45:00,0,"UNC","Neve King",2,2,9.825,0,0,1,3,0,2,1517,79
+"UNC_vs_Clemson_2025","02/09/25","Carmichael Arena",1,15:45:00,0,"UNC","Kaya Forbes",3,3,9.8,0,0,1,2,1,2,1517,142
+"UNC_vs_Clemson_2025","02/09/25","Carmichael Arena",1,15:45:00,0,"UNC","Gwen Fink",3,4,9.825,0,0,1,0,2,2,1517,77
+"UNC_vs_Clemson_2025","02/09/25","Carmichael Arena",1,15:45:00,0,"UNC","Isabelle Schaefer",4,5,9.85,0,0,1,1,1,2,1517,71
+"UNC_vs_Clemson_2025","02/09/25","Carmichael Arena",1,15:45:00,0,"UNC","Lali Dekanoidze",4,6,9.825,0,0,2,0,0,2,1517,81
+"UNC_vs_NCSU_2024","2/11/24","Reynolds Coliseum",0,16:00:00,25,"UNC","Julia Knower",3,1,9.7,0,0,1,3,1,2,2013,50
+"UNC_vs_NCSU_2024","2/11/24","Reynolds Coliseum",0,16:00:00,25,"UNC","Jamie Shearer",4,2,9.675,0,1,0,2,1,3,2013,89
+"UNC_vs_NCSU_2024","2/11/24","Reynolds Coliseum",0,16:00:00,25,"UNC","Kaya Forbes",2,3,9.675,0,0,2,3,2,2,2013,109
+"UNC_vs_NCSU_2024","2/11/24","Reynolds Coliseum",0,16:00:00,25,"UNC","Gwen Fink",2,4,9.825,0,0,1,2,1,2,2013,146
+"UNC_vs_NCSU_2024","2/11/24","Reynolds Coliseum",0,16:00:00,25,"UNC","Isabelle Schaefer",3,5,9.7,0,0,1,3,1,2,2013,164
+"UNC_vs_NCSU_2024","2/11/24","Reynolds Coliseum",0,16:00:00,25,"UNC","Lali Dekanoidze",3,6,9.85,0,0,1,1,0,3,2013,98
+"UNC_vs_NCSU_2024","2/11/24","Reynolds Coliseum",1,16:00:00,0,"NCSU","Kailee Adomaites",2,1,9.6,0,0,1,3,1,2,2013,184
+"UNC_vs_NCSU_2024","2/11/24","Reynolds Coliseum",1,16:00:00,0,"NCSU","Peyton Childs",3,2,9.8,0,1,0,2,0,3,2013,240
+"UNC_vs_NCSU_2024","2/11/24","Reynolds Coliseum",1,16:00:00,0,"NCSU","Madeline Reid",2,3,9.725,0,1,0,2,1,2,2013,51
+"UNC_vs_NCSU_2024","2/11/24","Reynolds Coliseum",1,16:00:00,0,"NCSU","Katie Harper",1,4,9.75,0,1,0,3,1,2,2013,73
+"UNC_vs_NCSU_2024","2/11/24","Reynolds Coliseum",1,16:00:00,0,"NCSU","Alexis Ortega",4,5,9.8,0,0,1,3,0,2,2013,86
+"UNC_vs_NCSU_2024","2/11/24","Reynolds Coliseum",1,16:00:00,0,"NCSU","Emily Shepard",4,6,9.875,0,1,0,1,0,3,2013,159
+"UNC_vs_PITT_2024","2/16/24","Carmichael Arena",0,19:00:00,475,"PITT","Julie Madso",1,1,9.75,0,0,2,2,0,2,1444,150
+"UNC_vs_PITT_2024","2/16/24","Carmichael Arena",0,19:00:00,475,"PITT","Reyna Garvey",2,2,9.825,0,0,1,1,1,2,1444,134
+"UNC_vs_PITT_2024","2/16/24","Carmichael Arena",0,19:00:00,475,"PITT","Faith Lerro",4,3,9.75,0,0,2,2,1,2,1444,172
+"UNC_vs_PITT_2024","2/16/24","Carmichael Arena",0,19:00:00,475,"PITT","Jordyn Ewing",3,4,9.85,0,1,0,1,1,3,1444,83
+"UNC_vs_PITT_2024","2/16/24","Carmichael Arena",0,19:00:00,475,"PITT","Emily Todd",1,5,9.825,0,0,1,1,1,2,1444,134
+"UNC_vs_PITT_2024","2/16/24","Carmichael Arena",0,19:00:00,475,"PITT","Jah'Liyah Bedminister",4,6,9.8,0,0,1,1,2,2,1444,145
+"UNC_vs_PITT_2024","2/16/24","Carmichael Arena",1,19:00:00,0,"UNC","Jamie Shearer",4,1,9.825,0,0,1,2,0,3,1444,192
+"UNC_vs_PITT_2024","2/16/24","Carmichael Arena",1,19:00:00,0,"UNC","Kaya Forbes",2,2,9.75,0,0,1,3,0,2,1444,126
+"UNC_vs_PITT_2024","2/16/24","Carmichael Arena",1,19:00:00,0,"UNC","Julia Knower",3,3,9.675,0,0,1,3,1,3,1444,137
+"UNC_vs_PITT_2024","2/16/24","Carmichael Arena",1,19:00:00,0,"UNC","Gwen Fink",2,4,9.9,0,1,0,1,0,3,1444,148
+"UNC_vs_PITT_2024","2/16/24","Carmichael Arena",1,19:00:00,0,"UNC","Isabelle Schaefer",3,5,9.925,0,1,0,1,0,3,1444,73
+"UNC_vs_PITT_2024","2/16/24","Carmichael Arena",1,19:00:00,0,"UNC","Lali Dekanoidze",3,6,9.9,0,1,0,1,0,3,1444,132
+"UNC_vs_Clemson_2024","2/24/24","Littlejohn Coliseum",0,19:30:00,273,"UNC","Jamie Shearer",4,1,9.725,0,1,0,3,2,2,8631,190
+"UNC_vs_Clemson_2024","2/24/24","Littlejohn Coliseum",0,19:30:00,273,"UNC","Julia Knower",3,2,9.825,0,1,0,2,1,3,8631,142
+"UNC_vs_Clemson_2024","2/24/24","Littlejohn Coliseum",0,19:30:00,273,"UNC","Kaya Forbes",2,3,9.175,0,0,3,4,2,1,8631,88
+"UNC_vs_Clemson_2024","2/24/24","Littlejohn Coliseum",0,19:30:00,273,"UNC","Gwen Fink",2,4,9.85,0,1,0,1,1,2,8631,69
+"UNC_vs_Clemson_2024","2/24/24","Littlejohn Coliseum",0,19:30:00,273,"UNC","Isabelle Schaefer",3,5,9.825,0,0,1,1,1,2,8631,81
+"UNC_vs_Clemson_2024","2/24/24","Littlejohn Coliseum",0,19:30:00,273,"UNC","Lali Dekanoidze",3,6,9.925,0,1,0,1,0,3,8631,174
+"UNC_vs_Clemson_2024","2/24/24","Littlejohn Coliseum",1,19:30:00,0,"Clemson","Rebecca Wells",4,1,9.85,0,1,0,1,1,3,8631,83
+"UNC_vs_Clemson_2024","2/24/24","Littlejohn Coliseum",1,19:30:00,0,"Clemson","Eve Jackson",3,2,9.9,0,1,0,1,0,3,8631,75
+"UNC_vs_Clemson_2024","2/24/24","Littlejohn Coliseum",1,19:30:00,0,"Clemson","Lilly Lippeatt",1,3,9.825,0,0,1,2,1,2,8631,67
+"UNC_vs_Clemson_2024","2/24/24","Littlejohn Coliseum",1,19:30:00,0,"Clemson","Kaitlin DeGuzman",5,4,9.725,0,1,0,3,2,2,8631,143
+"UNC_vs_Clemson_2024","2/24/24","Littlejohn Coliseum",1,19:30:00,0,"Clemson","Lauren Rutherford",3,5,9.825,0,0,1,1,0,2,8631,129
+"UNC_vs_Clemson_2024","2/24/24","Littlejohn Coliseum",1,19:30:00,0,"Clemson","Trinity Brown",2,6,9.85,0,1,0,2,0,3,8631,172
+"UNC_vs_Kentucky_2024","3/8/24","Carmichael Arena",0,19:30:00,463,"Kentucky","Hailey Davis",4,1,9.85,0,0,2,1,1,3,2140,144
+"UNC_vs_Kentucky_2024","3/8/24","Carmichael Arena",0,19:30:00,463,"Kentucky","Cecily Rizo",1,2,9.9,0,1,0,1,1,3,2140,139
+"UNC_vs_Kentucky_2024","3/8/24","Carmichael Arena",0,19:30:00,463,"Kentucky","Delaynee Rodriguez",1,3,9.95,0,1,0,1,0,3,2140,122
+"UNC_vs_Kentucky_2024","3/8/24","Carmichael Arena",0,19:30:00,463,"Kentucky","Jilian Procasky",3,4,9.875,0,0,1,2,0,2,2140,138
+"UNC_vs_Kentucky_2024","3/8/24","Carmichael Arena",0,19:30:00,463,"Kentucky","Bailey Bunn",4,5,9.875,0,1,0,2,1,3,2140,141
+"UNC_vs_Kentucky_2024","3/8/24","Carmichael Arena",0,19:30:00,463,"Kentucky","Raena Worley",5,6,9.9,0,0,1,0,1,3,2140,157
+"UNC_vs_Kentucky_2024","3/8/24","Carmichael Arena",1,19:30:00,0,"UNC","Jamie Shearer",4,1,9.45,0,0,2,4,2,1,2140,92
+"UNC_vs_Kentucky_2024","3/8/24","Carmichael Arena",1,19:30:00,0,"UNC","Julia Knower",3,2,9.825,0,1,0,2,1,3,2140,90
+"UNC_vs_Kentucky_2024","3/8/24","Carmichael Arena",1,19:30:00,0,"UNC","Gwen Fink",2,3,9.875,0,1,0,2,0,3,2140,82
+"UNC_vs_Kentucky_2024","3/8/24","Carmichael Arena",1,19:30:00,0,"UNC","Isabelle Schaefer",3,4,9.925,0,1,0,1,0,3,2140,155
+"UNC_vs_Kentucky_2024","3/8/24","Carmichael Arena",1,19:30:00,0,"UNC","Lali Dekanoidze",3,5,9.95,0,1,0,1,0,3,2140,210
+"UNC_vs_Kentucky_2024","3/8/24","Carmichael Arena",1,19:30:00,0,"UNC","Amy Wozniak",2,6,9.825,0,1,0,2,1,3,2140,138
+"UNC_vs_LSU_2024","3/15/24","Maravich Center",0,20:30:00,905,"UNC","Jamie Shearer",4,1,9.75,0,1,0,2,1,2,13283,131
+"UNC_vs_LSU_2024","3/15/24","Maravich Center",0,20:30:00,905,"UNC","Julia Knower",3,2,9.825,0,0,2,1,0,2,13283,73
+"UNC_vs_LSU_2024","3/15/24","Maravich Center",0,20:30:00,905,"UNC","Gwen Fink",2,3,9.875,0,1,0,2,0,3,13283,193
+"UNC_vs_LSU_2024","3/15/24","Maravich Center",0,20:30:00,905,"UNC","Isabelle Schaefer",3,4,9.125,1,0,2,2,0,1,13283,161
+"UNC_vs_LSU_2024","3/15/24","Maravich Center",0,20:30:00,905,"UNC","Lali Dekanoidze",3,5,9.8,0,0,2,2,1,3,13283,230
+"UNC_vs_LSU_2024","3/15/24","Maravich Center",0,20:30:00,905,"UNC","Amy Wozniak",2,6,9,1,1,0,2,1,2,13283,145
+"UNC_vs_LSU_2024","3/15/24","Maravich Center",1,20:30:00,0,"LSU","Alexis Jeffrey",3,1,9.85,0,1,0,2,1,3,13283,123
+"UNC_vs_LSU_2024","3/15/24","Maravich Center",1,20:30:00,0,"LSU","Ashley Cowan",2,2,9.95,0,1,0,1,1,3,13283,126
+"UNC_vs_LSU_2024","3/15/24","Maravich Center",1,20:30:00,0,"LSU","Aleah Finnegan",3,3,9.875,0,0,1,2,1,2,13283,77
+"UNC_vs_LSU_2024","3/15/24","Maravich Center",1,20:30:00,0,"LSU","Konnor McClain",1,4,9.875,0,0,1,2,0,3,13283,94
+"UNC_vs_LSU_2024","3/15/24","Maravich Center",1,20:30:00,0,"LSU","Savannah Schoenherr",5,5,9.95,0,1,0,1,0,3,13283,143
+"UNC_vs_LSU_2024","3/15/24","Maravich Center",1,20:30:00,0,"LSU","Haleigh Bryant",4,6,9.975,0,1,0,1,0,3,13283,191
